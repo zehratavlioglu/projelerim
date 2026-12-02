@@ -26,6 +26,8 @@ This repository contains short introductions to the projects I have built. My so
 | CourseTracker (KursTakip) | Tracker for online courses, platform, progress percentage and completion status. | HTML, CSS, JavaScript |
 | DevGlossary (YazilimSozlugu) | Software glossary with terms, categories, descriptions, search and favorites. | HTML, CSS, JavaScript |
 | InternFlow (StajFlow) | Flutter mobile app for tracking internship tasks and daily progress. | Flutter, Dart |
+| CampusShare (EldenEle) | TÜBİTAK 2209-A undergraduate research project for sustainable campus item sharing. | Flutter, FastAPI |
+| CyberattackDetectionSystem | Hybrid Intrusion Detection System using machine learning for Mirai Botnet DDoS traffic. | Python, Scikit-Learn, FastAPI, PostgreSQL, Flutter |
 
 ## Note
 
